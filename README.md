@@ -11,7 +11,7 @@ pip install -r requirements.txt
 
 ## Cómo correr
 
-Los notebooks están en `notebooks/` y se corren en orden (01 a 04).
+Los notebooks  se corren en orden (01 a 04).
 
 ## Entregables
 
@@ -21,7 +21,7 @@ Los notebooks están en `notebooks/` y se corren en orden (01 a 04).
 - `resumen_ejecutivo.pdf` — resumen de la Parte B
 - `predicciones.csv` — resultado de la Parte C
 
-El detalle de cada punto está en `02_calidad.ipynb`.
+El detalle de cada punto está en `02_calidad_data.ipynb`.
 
 ## Supuestos
 
