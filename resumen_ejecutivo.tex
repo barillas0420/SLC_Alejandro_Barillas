@@ -1,0 +1,87 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage[margin=1.6cm]{geometry}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{array}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\definecolor{marca}{HTML}{1F3A5F}
+\definecolor{acento}{HTML}{C0392B}
+\definecolor{verde}{HTML}{1E7A46}
+\definecolor{gris}{HTML}{EFEFEF}
+
+% Tarjeta KPI
+\newcommand{\kpi}[3]{%
+  \begin{minipage}[t]{0.235\textwidth}
+    \colorbox{gris}{\parbox[t][1.9cm][c]{\dimexpr\linewidth-2\fboxsep}{%
+      \centering
+      {\color{marca}\fontsize{17}{18}\selectfont\textbf{#1}}\\[2pt]
+      {\footnotesize #2}\\{\scriptsize\color{gray}#3}}}
+  \end{minipage}%
+}
+
+\begin{document}
+
+% ---------- Encabezado ----------
+\colorbox{marca}{\parbox{\dimexpr\textwidth-2\fboxsep}{%
+  \color{white}\vspace{2pt}
+  {\LARGE\textbf{Resumen Ejecutivo — Compras}}\\[2pt]
+  {\normalsize SLC · Ventas e inventario · 1--21 de agosto de 2026 · cifras en GTQ}\vspace{2pt}}}
+
+\vspace{10pt}
+
+% ---------- KPIs ----------
+\kpi{Q132.2M}{Venta neta del mes}{se toma en cuenta devoluciones}\hfill
+\kpi{Q10.3M}{Margen bruto}{7.4\% de la venta}\hfill
+\kpi{Q57.8M}{Dinero detenido}{stock sin venderse}\hfill
+\kpi{68}{Productos en riesgo}{se agotan en pocos días}
+
+\vspace{14pt}
+
+% ---------- Hallazgos ----------
+{\color{marca}\large\textbf{Puntos Importante}}\\[-6pt]
+{\color{marca}\rule{\textwidth}{1pt}}
+
+\begin{itemize}[leftmargin=14pt,itemsep=3pt,topsep=4pt]
+  \item \textbf{El negocio poco diversificado.} Solo \textbf{10 productos generan el 51\%} de la
+        venta y 41 productos llegan al 80\%. Todos son \textbf{celulares}, sobre todo la Serie A.
+  \item \textbf{Riesgo de desavastecimiento en los que más venden.} Varios de esos \emph{Los Más Vendidos}
+        (teléfonos Serie A) tienen stock casi en cero: su cobertura es de \textbf{menos de 1 día}.
+  \item \textbf{Mucho capital parado.} \textbf{Q57.8M} en 3,052 productos que no vendieron nada durante el periódo.
+        Un solo modelo (SM-A276, también Serie A) concentra \textbf{Q14.8M} sin moverse.
+  \item \textbf{Dónde se concentran las ganancias.} El margen lo aportan \textbf{Teléfonos por Distribución (+Q4.7M)}
+        y \textbf{Retail (+Q3.0M)}. El centro de servicio aporta \textbf{+Q0.47M} que hoy no se
+        puede atribuir a un canal.
+\end{itemize}
+
+\vspace{8pt}
+
+% ---------- Acciones ----------
+{\color{acento}\large\textbf{Acciones propuestas para la próxima semana}}\\[-6pt]
+{\color{acento}\rule{\textwidth}{1pt}}
+
+\vspace{4pt}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{0.70\textwidth}>{\raggedleft\arraybackslash}p{0.26\textwidth}@{}}
+\textbf{1. Reabastecer de urgencia los 68 SKU en riesgo.} Son teléfonos de alta rotación
+(Serie A) a punto de agotarse. &
+{\color{acento}\textbf{\large Q13.8M}}\newline{\scriptsize venta semanal en juego}\\
+\midrule
+\textbf{2. Liquidar / promocionar los productos detenido.} 3,052 productos sin venta en el periodo. Empezar por el top 10 (Q24.6M), en especial el SM-A276 (Q14.8M). &
+{\color{acento}\textbf{\large Q57.8M}}\newline{\scriptsize capital en riesgo}\\
+\midrule
+\textbf{3. Clasificar el canal del centro de servicio y revisar garantías.} Hoy su margen es
+invisible y se la trazabilidad. &
+{\color{acento}\textbf{\large Q0.47M}}\newline{\scriptsize }\\
+\end{tabular}
+
+
+
+\end{document}
